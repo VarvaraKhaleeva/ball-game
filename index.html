@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Лови шарики</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+  {
+    "imports": {}
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <div id="screen-select" class="screen">
+      <div class="panel">
+        <h1 class="logo">Лови шарики</h1>
+        <div class="choose">Выбери сложность</div>
+        <div class="buttons">
+          <button class="btn" data-diff="easy">Лёгкий</button>
+          <button class="btn" data-diff="medium">Средний</button>
+          <button class="btn" data-diff="hard">Сложный</button>
+        </div>
+        <div class="best">Лучший: <span id="best-display">0</span></div>
+      </div>
+    </div>
+
+    <div id="screen-game" class="screen hidden">
+      <div id="hud">
+        <div id="score">0</div>
+        <div id="lives">❤❤❤</div>
+        <button id="restart" class="small">⟳</button>
+      </div>
+      <div id="playarea" tabindex="0"></div>
+      <div id="overlay" class="hidden">
+        <div class="panel result">
+          <div id="final-score">0</div>
+          <div id="result-label">Игра окончена</div>
+          <div class="buttons">
+            <button id="try-again" class="btn">Повторить</button>
+            <button id="to-menu" class="btn alt">В меню</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <audio id="snd-pop" src="pop.mp3"></audio>
+    <audio id="snd-err" src="error.mp3"></audio>
+    <audio id="snd-win" src="win.mp3"></audio>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
